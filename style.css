@@ -1,0 +1,304 @@
+<style>
+    body {
+        margin: 0;
+        font-family: Arial, Helvetica, sans-serif;
+        background-color: rgb(244, 235, 236);
+    }
+
+    header {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 10px;
+        background-color: rgb(247, 236, 236);
+    }
+
+    nav ul {
+        display: flex;
+        list-style-type: none;
+        gap: 50px;
+    }
+
+    li a {
+        text-transform: capitalize;
+        text-decoration: none;
+        font-weight: bold;
+        color: black;
+    }
+
+    li a:hover {
+        color: red;
+    }
+
+    .divlien {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 50px;
+    }
+
+    .divlien-text {
+        width: 30%;
+        margin-top: 20px;
+    }
+
+    .divlien-img img {
+        width: 700px;
+        border-radius: 0%;
+        margin-top: 20px;
+        height: 380px;
+
+    }
+
+    .button {
+        padding: 10px 20px;
+        border: none;
+        cursor: pointer;
+    }
+
+    .btn1 {
+        background-color: red;
+        color: white;
+        padding: 5px;
+    }
+
+    .btn2 {
+        background: white;
+        color: red;
+        border: 1px solid;
+        padding: 5px;
+    }
+
+    .sevices {
+        text-align: center;
+        padding: 50px;
+        background: white;
+        justify-content: center;
+        display: flex;
+        background-color:gray;
+    }
+
+    .divcliens {
+        justify-content: center;
+        align-items: center;
+        display: flex;
+        margin-top: 80px;
+        gap: 20px;
+    }
+
+    .divclien {
+        width: 250px;
+        padding: 20px;
+        border: 1px solid;
+        height: 250px;
+    }
+
+    .logo {
+        font-size: 24px;
+        font-weight: bold;
+    }
+
+    .logo span {
+        color: red;
+    }
+
+    .logo {
+        font-size: 22px;
+        font-weight: bold;
+    }
+
+    .logo-circle {
+        display: inline-block;
+        width: 35px;
+        height: 35px;
+        line-height: 35px;
+        text-align: center;
+        border: 2px solid red;
+        border-radius: 80%;
+        color: red;
+        margin-right: 5px;
+    }
+
+    .divclien a {
+        text-decoration: none;
+    }
+
+    footer {
+        background: white;
+        padding: 60px;
+    }
+
+    .ctn-container {
+        display: flex;
+        justify-content: space-between;
+    }
+
+    .ctn input {
+        padding: 8px;
+        margin-bottom: 10px;
+        width: 200px;
+    }
+
+    .copyright {
+        text-align: center;
+    }
+
+    .service-container {
+        display: flex;
+        justify-content: space-between;
+        margin-top: 40px;
+    }
+
+    .service-box {
+        background: #fafafa;
+        padding: 30px;
+        width: 30%;
+    }
+
+    .process {
+        padding: 80px 60px;
+        background: #f5f5f5;
+    }
+
+    .process-container {
+        display: flex;
+        justify-content: space-between;
+        margin-top: 40px;
+    }
+
+    .process-image img {
+        width: 400px;
+    }
+
+    .step {
+        display: flex;
+        margin-bottom: 20px;
+    }
+
+    .step span {
+        background: red;
+        color: white;
+        width: 30px;
+        height: 30px;
+        text-align: center;
+        line-height: 30px;
+        border-radius: 50%;
+        margin-right: 15px;
+    }
+
+    .mon {
+        padding: 80px 60px;
+        background: white;
+    }
+
+    .mon-container {
+        display: flex;
+        justify-content: space-between;
+        margin-top: 40px;
+    }
+
+    .mon-image img {
+        width: 700px;
+    }
+
+    .atn {
+        display: flex;
+        margin-bottom: 20px;
+    }
+
+    .atn span {
+        background: red;
+        color: white;
+        width: 30px;
+        height: 30px;
+        text-align: center;
+        line-height: 30px;
+        border-radius: 50%;
+        margin-right: 15px;
+    }
+
+    .benoit {
+        padding: 100px 80px;
+        background: white;
+    }
+
+    .benoit-title {
+        text-align: center;
+        margin-bottom: 60px;
+    }
+
+    .benoit-title h2 {
+        font-size: 40px;
+        font-family: serif;
+        font-weight: 500;
+        line-height: 1.4;
+    }
+
+    .benoit-line {
+        width: 120px;
+        height: 2px;
+        background: #ddd;
+        margin: 20px auto;
+    }
+
+    .benoit-container {
+        display: flex;
+        justify-content: space-between;
+        gap: 30px;
+    }
+
+    .benoit-card {
+        background: white;
+        width: 23%;
+        border-radius: 10px;
+        overflow: hidden;
+        box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+        border-bottom: 3px solid red;
+        /* ligne rouge en bas */
+    }
+
+    .benoit-card img {
+        width: 100%;
+        display: block;
+    }
+
+    .benoit-info {
+        padding: 20px;
+    }
+
+    .benoit-info h3 {
+        font-size: 18px;
+        margin-bottom: 5px;
+    }
+
+    .benoit-info p {
+        color: gray;
+        font-size: 14px;
+    }
+
+     .services h1 {
+        justify-content: center;
+        align-items: center;
+        display: flex;
+        background-color: white;
+    }
+    .divclien p{
+        font-size: 12.5px;
+        margin-top: 100px;
+    }
+    .mon h2{
+        justify-content: center;
+        align-items: center;
+        display: flex;
+    }
+    .divclien a{
+        color: red;
+    }
+    .btn-red{
+        margin-top: 10px;
+        background-color: red;
+    }
+    .btn p{
+        margin-left: 20px;
+    }
+</style>
